@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -46,7 +47,33 @@
       <div class="section-heading"><p class="eyebrow">01 / DAS BIN ICH</p><h2>Ein bisschen <span>über mich.</span></h2></div>
       <div class="about-grid">
         <div class="about-note"><span class="note-icon">✳</span><p>„Jeder Tag ist eine neue Möglichkeit, etwas zu lernen, auszuprobieren und eigene Ideen umzusetzen.“</p></div>
-        <div class="about-copy"><p>Ich bin <strong>dein Name</strong> und das ist meine persönliche Website. Hier möchte ich mich vorstellen und Dinge teilen, die mich interessieren.</p><p>Ergänze diesen Bereich mit ein paar Sätzen über dich: Was machst du gerne? Was ist dir wichtig? Was sollten Besucher über dich wissen?</p></div>
+        <div class="about-copy">
+          <p id="about-text" class="about-text-content">Ich bin dein Name und das ist meine persönliche Website. Hier möchte ich mich vorstellen und Dinge teilen, die mich interessieren.
+
+Ergänze diesen Bereich mit ein paar Sätzen über dich: Was machst du gerne? Was ist dir wichtig? Was sollten Besucher über dich wissen?</p>
+          <button class="edit-about-button" id="open-editor" type="button">🔒 Über mich bearbeiten</button>
+          <div class="editor-panel" id="editor-panel" hidden>
+            <form id="login-form" class="editor-form">
+              <h3>Geschützter Bearbeitungsbereich</h3>
+              <p>Melde dich mit deinem Supabase-Benutzerkonto an, um deinen Text zu bearbeiten.</p>
+              <label for="editor-email">E-Mail-Adresse</label>
+              <input id="editor-email" type="email" autocomplete="username" required>
+              <label for="editor-password">Passwort</label>
+              <input id="editor-password" type="password" autocomplete="current-password" required>
+              <button class="button button-primary" type="submit">Anmelden</button>
+            </form>
+            <form id="about-edit-form" class="editor-form" hidden>
+              <h3>Deinen Über-mich-Text bearbeiten</h3>
+              <label for="about-edit-text">Dein Text</label>
+              <textarea id="about-edit-text" rows="8" maxlength="5000" required></textarea>
+              <div class="editor-actions">
+                <button class="button button-primary" type="submit">Änderungen speichern</button>
+                <button class="editor-secondary" id="logout-editor" type="button">Abmelden</button>
+              </div>
+            </form>
+            <p class="editor-status" id="editor-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
       </div>
     </section>
 
