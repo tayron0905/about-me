@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="Meine persönliche Website – ein kleiner Einblick in meine Welt.">
+  <title>Über mich – Meine persönliche Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#start" aria-label="Zur Startseite"><span class="brand-mark">M</span><span>Meine Seite</span></a>
+    <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Hauptnavigation">
+      <a href="#ueber-mich">Über mich</a>
+      <a href="#interessen">Interessen</a>
+      <a href="#projekte">Projekte</a>
+      <a class="nav-cta" href="#kommentare">Kommentare <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="start">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> WILLKOMMEN AUF MEINER WEBSITE</p>
+        <h1>Hey, ich bin <span>dein Name.</span></h1>
+        <p class="hero-text">Schön, dass du hier bist! Auf dieser Seite findest du ein paar Dinge über mich, meine Interessen und die Projekte, an denen ich arbeite.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#ueber-mich">Lern mich kennen <span>↓</span></a>
+          <a class="text-link" href="#kommentare">Schreib einen Kommentar ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Dekorative Illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card"><span class="art-spark">✳</span><span class="art-word">HELLO<br>WORLD.</span><span class="art-caption">MEIN KLEINER PLATZ IM INTERNET</span></div>
+        <span class="floating-tag tag-top">✦ kreativ sein</span><span class="floating-tag tag-bottom">⌘ Dinge bauen</span>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="ueber-mich">
+      <div class="section-heading"><p class="eyebrow">01 / DAS BIN ICH</p><h2>Ein bisschen <span>über mich.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-note"><span class="note-icon">✳</span><p>„Jeder Tag ist eine neue Möglichkeit, etwas zu lernen, auszuprobieren und eigene Ideen umzusetzen.“</p></div>
+        <div class="about-copy"><p>Ich bin <strong>dein Name</strong> und das ist meine persönliche Website. Hier möchte ich mich vorstellen und Dinge teilen, die mich interessieren.</p><p>Ergänze diesen Bereich mit ein paar Sätzen über dich: Was machst du gerne? Was ist dir wichtig? Was sollten Besucher über dich wissen?</p></div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="interessen">
+      <div class="section-heading"><p class="eyebrow">02 / WAS ICH MAG</p><h2>Meine <span>Interessen.</span></h2></div>
+      <div class="interest-grid">
+        <article class="interest-card"><span class="interest-icon">⌘</span><h3>Technik & Computer</h3><p>Hier kannst du erzählen, welche Technik-Themen dich begeistern.</p></article>
+        <article class="interest-card"><span class="interest-icon">✦</span><h3>Kreativität</h3><p>Platz für Hobbys, kreative Ideen und Dinge, die dir Spaß machen.</p></article>
+        <article class="interest-card"><span class="interest-icon">↗</span><h3>Neue Projekte</h3><p>Zeig, woran du gerade tüftelst und was du als Nächstes vorhast.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="projekte">
+      <div class="section-heading"><p class="eyebrow">03 / WAS ICH MACHE</p><h2>Meine <span>Projekte.</span></h2></div>
+      <div class="project-panel"><div><span class="project-label">AKTUELL IN ARBEIT</span><h3>Ideen werden Wirklichkeit.</h3><p>Hier kannst du deine eigenen Projekte vorstellen und Links dazu ergänzen.</p></div><span class="project-arrow">↗</span></div>
+    </section>
+
+    <section class="section-wrap comments-section" id="kommentare">
+      <div class="section-heading"><p class="eyebrow">04 / DEINE MEINUNG</p><h2>Lass einen <span>Kommentar da.</span></h2><p class="section-intro">Ich freue mich über deine Nachricht. Du kannst Fragen stellen oder einfach Hallo sagen.</p></div>
+      <div id="giscus-container" class="comments-box">
+        <div class="comments-placeholder"><span>💬</span><h3>Kommentare kommen hierher</h3><p>Die Kommentarfunktion wird kostenlos über GitHub Discussions mit Giscus eingebunden. Dafür müssen wir sie einmalig aktivieren.</p><a href="https://giscus.app/de" target="_blank" rel="noopener noreferrer">Giscus einrichten ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#start"><span class="brand-mark">M</span><span>Meine Seite</span></a><p>Mit ♥ gemacht · <span id="year"></span></p><a href="#start">Nach oben ↑</a></footer>
+</body>
+</html>
